@@ -2,7 +2,7 @@
   "name": "lopebase",
   "description": "The LopeBase plugin for Claude Code: site health, search, traffic, and revenue data from your LopeBase workspace.",
   "owner": {
-    "name": "Jackalope Digital, LLC",
+    "name": "Jackalope Digital",
     "email": "contact@jackalope.digital"
   },
   "plugins": [
