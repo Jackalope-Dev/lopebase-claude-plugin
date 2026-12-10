@@ -31,7 +31,9 @@ In Claude Desktop or claude.ai, you can also add the server on its own: Settings
 
 ## Help
 
-Docs: https://lopebase.com/docs/mcp-server. Support: https://lopebase.com/contact. Privacy: https://app.lopebase.com/legal/privacy.
+- Docs: https://lopebase.com/docs/mcp-server
+- Support: https://lopebase.com/contact
+- Privacy: https://app.lopebase.com/legal/privacy
 
 ## License
 

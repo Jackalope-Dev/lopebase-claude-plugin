@@ -19,5 +19,7 @@
     "revenue",
     "content"
   ],
-  "privacyPolicyUrl": "https://app.lopebase.com/legal/privacy"
+  "privacyPolicyUrl": "https://app.lopebase.com/legal/privacy",
+  "supportUrl": "https://lopebase.com/contact",
+  "documentationUrl": "https://lopebase.com/docs/mcp-server"
 }
