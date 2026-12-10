@@ -1,0 +1,15 @@
+{
+  "name": "lopebase",
+  "description": "The LopeBase plugin for Claude Code: site health, search, traffic, and revenue data from your LopeBase workspace.",
+  "owner": {
+    "name": "Jackalope Digital, LLC",
+    "email": "contact@jackalope.digital"
+  },
+  "plugins": [
+    {
+      "name": "lopebase",
+      "source": "./",
+      "description": "Check how your sites and apps are doing, read their search, traffic, and revenue data, and plan content from your LopeBase workspace."
+    }
+  ]
+}

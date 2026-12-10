@@ -1,0 +1,23 @@
+{
+  "name": "lopebase",
+  "displayName": "LopeBase",
+  "description": "Check how your sites and apps are doing, read their search, traffic, and revenue data, and plan content from your LopeBase workspace.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jackalope Digital, LLC",
+    "email": "contact@jackalope.digital",
+    "url": "https://lopebase.com"
+  },
+  "homepage": "https://lopebase.com",
+  "repository": "https://github.com/Jackalope-Dev/lopebase-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "analytics",
+    "uptime",
+    "search-console",
+    "revenue",
+    "content"
+  ],
+  "privacyPolicyUrl": "https://app.lopebase.com/legal/privacy"
+}
