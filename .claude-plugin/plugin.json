@@ -21,5 +21,6 @@
   ],
   "privacyPolicyUrl": "https://app.lopebase.com/legal/privacy",
   "supportUrl": "https://lopebase.com/contact",
-  "documentationUrl": "https://lopebase.com/docs/mcp-server"
+  "documentationUrl": "https://lopebase.com/docs/mcp-server",
+  "termsOfServiceUrl": "https://app.lopebase.com/legal/terms"
 }
